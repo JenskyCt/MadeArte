@@ -1,0 +1,504 @@
+/* ===== GENERALES ===== */
+
+*{
+box-sizing:border-box;
+}
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#fff;
+color:#333;
+}
+
+h2{
+font-size:clamp(1.6rem,3vw,2.3rem);
+font-weight:bold;
+text-align:center;
+margin-bottom:30px;
+}
+
+p{
+line-height:1.5;
+}
+
+.separador{
+border:0;
+border-top:2px solid #aaa;
+margin:50px 0;
+}
+
+
+/* ===== HEADER ===== */
+
+.navbar{
+background:#fff;
+padding:8px 0;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.navbar .container{
+display:flex;
+align-items:center;
+}
+
+.logo{
+width:85px;
+height:85px;
+object-fit:cover;
+border-radius:50%;
+transition:.3s;
+}
+
+.logo:hover{
+transform:scale(1.12);
+}
+
+.navbar-nav{
+gap:30px;
+}
+
+.nav-link{
+position:relative;
+color:#444!important;
+font-weight:600;
+padding:8px 0!important;
+}
+
+.nav-link::after{
+content:"";
+position:absolute;
+left:0;
+bottom:0;
+width:0;
+height:3px;
+background:#c90000;
+transition:.3s;
+}
+
+.nav-link:hover{
+color:#c90000!important;
+}
+
+.nav-link:hover::after{
+width:100%;
+}
+
+.telefono-header{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:bold;
+color:#444;
+}
+
+.telefono-header i{
+color:#c90000;
+}
+
+
+/* ===== SECCION 1 BANNER ===== */
+
+.banner-principal{
+height:600px;
+position:relative;
+overflow:hidden;
+}
+
+.banner-principal img{
+width:100%;
+height:100%;
+object-fit:cover;
+filter:brightness(.65);
+}
+
+.banner-contenido{
+position:absolute;
+bottom:80px;
+left:50%;
+transform:translateX(-50%);
+}
+
+.btn-comprar{
+background:#5b3518;
+color:#fff;
+padding:15px 45px;
+font-size:1.2rem;
+font-weight:bold;
+border-radius:8px;
+text-decoration:none;
+display:inline-block;
+transition:.3s;
+}
+
+.btn-comprar:hover{
+background:#c90000;
+color:#fff;
+transform:scale(1.05);
+}
+
+
+/* ===== SECCION 2 CARRUSEL ===== */
+
+.carrusel-muebles{
+max-width:1100px;
+}
+
+.carrusel-muebles .carousel-item{
+height:450px;
+position:relative;
+}
+
+.carrusel-muebles img{
+height:100%;
+width:100%;
+object-fit:cover;
+}
+
+.mueble-overlay{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+padding:20px;
+background:rgba(0,0,0,.55);
+text-align:center;
+}
+
+.mueble-overlay h3{
+color:white;
+margin:0;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+background-color:#333;
+border-radius:50%;
+padding:25px;
+}
+
+
+/* ===== SECCION 3 PRODUCTOS ===== */
+
+.productos-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.producto-card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.producto-card:hover{
+transform:scale(1.05);
+}
+
+.producto-card img{
+width:100%;
+height:240px;
+object-fit:cover;
+}
+
+.producto-info{
+padding:20px;
+text-align:center;
+}
+
+
+
+/* ===== SECCION 4 DIFERENCIA ===== */
+
+.diferencia img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+
+/* ===== SECCION 5 GALERIA ===== */
+
+.galeria-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.galeria-item{
+position:relative;
+overflow:hidden;
+border-radius:10px;
+}
+
+.galeria-item img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.galeria-item a{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:45px;
+color:white;
+opacity:0;
+transition:.3s;
+}
+
+.galeria-item:hover a{
+opacity:1;
+}
+
+.galeria-item:hover img{
+filter:brightness(.5);
+}
+
+
+/* ===== SECCION 6 VISITANOS ===== */
+
+.ubicaciones{
+list-style:none;
+padding:0;
+}
+
+.ubicaciones li{
+margin:15px 0;
+}
+
+.ubicacion-link{
+color:#5b3518;
+font-size:1.2rem;
+text-decoration:none;
+font-weight:bold;
+}
+
+.ubicacion-link:hover{
+color:#c90000;
+}
+
+.visitanos img{
+border-radius:15px;
+}
+
+/* ===== UBICACIONES ===== */
+
+.ubicaciones{
+list-style:none;
+padding:0;
+}
+
+.ubicaciones li{
+margin:15px 0;
+}
+
+.ubicacion-link{
+display:flex;
+align-items:center;
+gap:12px;
+color:#5b3518;
+font-size:1.2rem;
+font-weight:bold;
+text-decoration:none;
+transition:.3s;
+}
+
+.ubicacion-link i{
+color:#c90000;
+font-size:1.3rem;
+}
+
+.ubicacion-link:hover{
+color:#c90000;
+transform:translateX(8px);
+}
+
+
+/* ===== SECCION 7 BENEFICIOS ===== */
+
+.beneficios-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+text-align:center;
+}
+
+.beneficio{
+padding:25px;
+transition:.3s;
+}
+
+.beneficio:hover{
+transform:translateY(-10px);
+}
+
+.beneficio i{
+font-size:45px;
+color:#5b3518;
+margin-bottom:15px;
+}
+
+
+
+/* ===== SECCION 8 CONTACTO ===== */
+
+.contacto-final{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+align-items:center;
+text-align:center;
+padding:40px 0;
+}
+
+.contacto-logo img{
+width:120px;
+border-radius:50%;
+}
+
+.redes-sociales a{
+font-size:35px;
+margin:10px;
+color:#333;
+}
+
+.redes-sociales a:hover{
+color:#c90000;
+}
+
+
+/* ===== WHATSAPP ===== */
+
+.whatsapp-button{
+position:fixed;
+right:25px;
+bottom:25px;
+width:60px;
+height:60px;
+display:flex;
+align-items:center;
+justify-content:center;
+background:#25D366;
+color:white;
+border-radius:50%;
+font-size:2rem;
+text-decoration:none;
+z-index:1000;
+}
+
+.whatsapp-button:hover{
+background:#128C7E;
+}
+
+
+/* ===== FOOTER ===== */
+
+footer{
+background:#212529;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+footer p{
+margin:0;
+}
+
+
+
+/* ===== TABLET ===== */
+
+@media(max-width:992px){
+
+.productos-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.beneficios-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+/* ===== CELULAR ===== */
+
+@media(max-width:576px){
+
+.banner-principal{
+height:350px;
+}
+
+.banner-contenido{
+bottom:40px;
+}
+
+.carrusel-muebles .carousel-item{
+height:280px;
+}
+
+
+/* tarjetas como carrusel */
+
+.productos-grid{
+display:flex;
+overflow-x:auto;
+scroll-snap-type:x mandatory;
+}
+
+.producto-card{
+min-width:90%;
+scroll-snap-align:center;
+}
+
+
+/* beneficios 2x2 */
+
+.beneficios-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.beneficio i{
+font-size:35px;
+}
+
+
+.galeria-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+
+.contacto-final{
+grid-template-columns:1fr;
+gap:25px;
+}
+
+
+.logo{
+width:70px;
+height:70px;
+}
+
+}
+
+/* ===== BOTON GALERIA ===== */
+
+.boton-galeria{
+display:flex;
+justify-content:center;
+margin-top:40px;
+}
+
+.boton-galeria .btn-comprar{
+opacity:.75;
+}
+
+.boton-galeria .btn-comprar:hover{
+opacity:.9;
+transform:scale(1.05);
+background:#5b3518;
+}

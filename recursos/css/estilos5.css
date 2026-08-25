@@ -1,0 +1,310 @@
+/* ===== GENERALES ===== */
+
+*{
+box-sizing:border-box;
+}
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#fff;
+color:#333;
+}
+
+p{
+line-height:1.6;
+}
+
+.separador{
+border-top:2px solid #aaa;
+margin:50px 0;
+}
+
+
+/* ===== HEADER ===== */
+
+.navbar{
+background:#fff;
+padding:8px 0;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.navbar .container{
+display:flex;
+align-items:center;
+}
+
+.logo{
+width:85px;
+height:85px;
+object-fit:cover;
+border-radius:50%;
+transition:.3s;
+}
+
+.logo:hover{
+transform:scale(1.12);
+}
+
+.navbar-nav{
+gap:30px;
+}
+
+.nav-link{
+position:relative;
+color:#444!important;
+font-size:1.05rem;
+font-weight:600;
+padding:8px 0!important;
+transition:.3s;
+}
+
+.nav-link::after{
+content:"";
+position:absolute;
+left:0;
+bottom:0;
+width:0;
+height:3px;
+background:#c90000;
+transition:.3s;
+}
+
+.nav-link:hover,
+.nav-link.active{
+color:#c90000!important;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after{
+width:100%;
+}
+
+.telefono-header{
+display:flex;
+align-items:center;
+gap:10px;
+color:#444;
+font-weight:bold;
+}
+
+.telefono-header i{
+color:#c90000;
+}
+
+
+/* ===== SECCION 1 CONTACTO ===== */
+
+.contacto-principal{
+padding:90px 20px;
+text-align:center;
+max-width:1000px;
+}
+
+.contacto-principal h1{
+font-size:clamp(2rem,5vw,3.5rem);
+font-weight:bold;
+color:#5b3518;
+margin-bottom:30px;
+}
+
+.contacto-principal p{
+font-size:1.15rem;
+color:#555;
+margin-bottom:40px;
+}
+
+
+.btn-comprar{
+display:inline-block;
+background:#5b3518;
+color:#fff;
+padding:15px 40px;
+border-radius:8px;
+font-size:1.1rem;
+font-weight:bold;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn-comprar:hover{
+background:#c90000;
+color:#fff;
+transform:scale(1.05);
+}
+
+
+/* ===== SECCION 2 UBICACIONES ===== */
+
+.ubicaciones-contacto{
+padding:50px 0;
+}
+
+.ubicaciones-contacto h2{
+text-align:center;
+font-size:clamp(2rem,4vw,3rem);
+font-weight:bold;
+color:#5b3518;
+margin-bottom:50px;
+}
+
+.ubicacion-info{
+padding:30px;
+}
+
+.ubicacion-info h3{
+color:#5b3518;
+font-size:1.5rem;
+margin-bottom:20px;
+}
+
+.ubicacion-info ul{
+list-style:none;
+padding:0;
+}
+
+.ubicacion-info li{
+font-size:1.1rem;
+margin-bottom:15px;
+color:#555;
+}
+
+.ubicacion-info i{
+color:#c90000;
+margin-right:10px;
+}
+
+.imagen-ubicacion{
+width:100%;
+height:400px;
+object-fit:cover;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+
+/* ===== WHATSAPP ===== */
+
+.whatsapp-button{
+position:fixed;
+right:25px;
+bottom:25px;
+width:60px;
+height:60px;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#25D366;
+color:#fff;
+border-radius:50%;
+font-size:2rem;
+text-decoration:none;
+z-index:1000;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+transition:.3s;
+}
+
+.whatsapp-button:hover{
+background:#128C7E;
+transform:scale(1.1);
+}
+
+
+/* ===== FOOTER ===== */
+
+footer{
+background:#212529;
+color:#fff;
+text-align:center;
+padding:25px 10px;
+}
+
+footer p{
+margin:0;
+}
+
+
+/* ===== TABLET ===== */
+
+@media(max-width:992px){
+
+.navbar .container{
+flex-wrap:wrap;
+}
+
+.navbar-collapse{
+width:100%;
+}
+
+.navbar-nav{
+align-items:flex-start;
+text-align:left;
+gap:15px;
+margin-top:20px!important;
+}
+
+.telefono-header{
+margin-top:20px;
+}
+
+}
+
+
+/* ===== CELULAR ===== */
+
+@media(max-width:576px){
+
+.logo{
+width:70px;
+height:70px;
+}
+
+.contacto-principal{
+padding:50px 20px;
+}
+
+.contacto-principal h1{
+font-size:2rem;
+}
+
+.contacto-principal p{
+font-size:1rem;
+}
+
+.btn-comprar{
+padding:12px 30px;
+}
+
+
+.ubicaciones-contacto{
+padding:30px 15px;
+}
+
+.ubicaciones-contacto h2{
+margin-bottom:30px;
+}
+
+.ubicacion-info{
+padding:10px;
+text-align:center;
+}
+
+.ubicacion-info li{
+font-size:1rem;
+}
+
+.imagen-ubicacion{
+height:280px;
+margin-top:25px;
+}
+
+
+.whatsapp-button{
+width:50px;
+height:50px;
+font-size:1.5rem;
+right:15px;
+bottom:15px;
+}
+
+}

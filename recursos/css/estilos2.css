@@ -1,0 +1,327 @@
+/* ===== GENERALES ===== */
+
+*{
+box-sizing:border-box;
+}
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#fff;
+color:#333;
+}
+
+p{
+line-height:1.6;
+}
+
+.separador{
+border:0;
+border-top:2px solid #aaa;
+margin:50px 0;
+}
+
+
+/* ===== HEADER ===== */
+
+.navbar{
+background:#fff;
+padding:8px 0;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.navbar .container{
+display:flex;
+align-items:center;
+}
+
+.logo{
+width:85px;
+height:85px;
+object-fit:cover;
+border-radius:50%;
+transition:.3s;
+}
+
+.logo:hover{
+transform:scale(1.12);
+}
+
+.navbar-nav{
+gap:30px;
+}
+
+.nav-link{
+position:relative;
+color:#444!important;
+font-size:1.05rem;
+font-weight:600;
+padding:8px 0!important;
+transition:.3s;
+}
+
+.nav-link::after{
+content:"";
+position:absolute;
+left:0;
+bottom:0;
+width:0;
+height:3px;
+background:#c90000;
+transition:.3s;
+}
+
+.nav-link:hover,
+.nav-link.active{
+color:#c90000!important;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after{
+width:100%;
+}
+
+.telefono-header{
+display:flex;
+align-items:center;
+gap:10px;
+color:#444;
+font-weight:bold;
+}
+
+.telefono-header i{
+color:#c90000;
+}
+
+
+/* ===== SECCION 1 NOSOTROS ===== */
+
+.nosotros-banner{
+padding:60px 0;
+}
+
+.nosotros-banner .carousel{
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.nosotros-banner img{
+width:100%;
+height:420px;
+object-fit:cover;
+}
+
+.texto-nosotros{
+padding:30px;
+}
+
+.texto-nosotros h1{
+font-size:clamp(2.5rem,5vw,4rem);
+color:#5b3518;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+.texto-nosotros p{
+font-size:1.15rem;
+color:#555;
+}
+
+
+/* ===== SECCION 2 MISION VISION ===== */
+
+.mision-vision{
+padding:20px 0;
+}
+
+.mv-card{
+height:100%;
+padding:35px;
+background:#f8f8f8;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.mv-card:hover{
+transform:translateY(-8px);
+}
+
+.mv-card h2{
+color:#5b3518;
+font-size:2rem;
+margin-bottom:20px;
+}
+
+.mv-card p{
+font-size:1.05rem;
+}
+
+
+/* ===== SECCION 3 BENEFICIOS ===== */
+
+.beneficios-nosotros{
+padding:30px 0 60px;
+}
+
+.beneficios-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.beneficio{
+text-align:center;
+padding:25px;
+transition:.3s;
+}
+
+.beneficio:hover{
+transform:translateY(-10px);
+}
+
+.beneficio i{
+font-size:45px;
+color:#5b3518;
+margin-bottom:15px;
+}
+
+.beneficio h3{
+font-size:1.2rem;
+}
+
+
+
+/* ===== WHATSAPP ===== */
+
+.whatsapp-button{
+position:fixed;
+right:25px;
+bottom:25px;
+width:60px;
+height:60px;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#25D366;
+color:#fff;
+border-radius:50%;
+font-size:2rem;
+text-decoration:none;
+z-index:1000;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+transition:.3s;
+}
+
+.whatsapp-button:hover{
+background:#128C7E;
+transform:scale(1.1);
+}
+
+
+
+/* ===== FOOTER ===== */
+
+footer{
+background:#212529;
+color:#fff;
+text-align:center;
+padding:25px 10px;
+}
+
+footer p{
+margin:0;
+}
+
+
+
+/* ===== TABLET ===== */
+
+@media(max-width:992px){
+
+.navbar .container{
+flex-wrap:wrap;
+}
+
+.navbar-collapse{
+width:100%;
+}
+
+.navbar-nav{
+align-items:flex-start;
+text-align:left;
+gap:15px;
+margin-top:20px!important;
+}
+
+.telefono-header{
+margin-top:20px;
+}
+
+.beneficios-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+
+/* ===== CELULAR ===== */
+
+@media(max-width:576px){
+
+.logo{
+width:70px;
+height:70px;
+}
+
+.nosotros-banner{
+padding:30px 15px;
+}
+
+.nosotros-banner .row{
+flex-direction:column;
+}
+
+.nosotros-banner img{
+height:260px;
+}
+
+.texto-nosotros{
+padding:20px 0;
+text-align:center;
+}
+
+.texto-nosotros p{
+display:none;
+}
+
+.mv-card{
+margin-bottom:20px;
+padding:25px;
+}
+
+.beneficios-grid{
+grid-template-columns:repeat(2,1fr);
+gap:10px;
+}
+
+.beneficio{
+padding:15px 5px;
+}
+
+.beneficio i{
+font-size:35px;
+}
+
+.whatsapp-button{
+width:50px;
+height:50px;
+font-size:1.5rem;
+right:15px;
+bottom:15px;
+}
+
+}
