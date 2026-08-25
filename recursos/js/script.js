@@ -21,6 +21,7 @@ botonCargarMas.addEventListener("click",function(){
 imagenesExtra.forEach(function(ruta,index){
 
 const item=document.createElement("div");
+
 item.classList.add("galeria-item");
 
 item.innerHTML=`
@@ -41,7 +42,7 @@ cantidadCargas++;
 }
 
 
-/* ===== EVITAR ENLACES VACIOS DE INSTAGRAM ===== */
+/* ===== EVITAR ENLACES VACIOS INSTAGRAM ===== */
 
 const enlacesInstagram=document.querySelectorAll(".galeria-item a");
 
@@ -57,18 +58,19 @@ event.preventDefault();
 
 });
 
-});
 
 /* ===== SECCION 6: CAMBIO DE UBICACION ===== */
 
 const enlacesUbicacion=document.querySelectorAll(".ubicacion-link");
 const imagenUbicacion=document.getElementById("imagenUbicacion");
 
+
 const ubicaciones={
 "Quito":"recursos/imagenes/ubicacion3.jpg",
 "Ambato":"recursos/imagenes/ubicacion1.webp",
 "Cuenca":"recursos/imagenes/ubicacion2.jpg"
 };
+
 
 enlacesUbicacion.forEach(function(enlace){
 
@@ -78,11 +80,17 @@ event.preventDefault();
 
 const ciudad=enlace.textContent.trim();
 
+
 if(imagenUbicacion && ubicaciones[ciudad]){
+
 imagenUbicacion.src=ubicaciones[ciudad];
 imagenUbicacion.alt="Ubicación "+ciudad;
+
 }
 
 });
+
+});
+
 
 });
